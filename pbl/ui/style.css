@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e2e8f0; }
+header { padding: 12px 16px; border-bottom: 1px solid #334155; }
+h1 { margin: 0 0 8px 0; font-size: 20px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.controls label { background: #1e293b; padding: 4px 8px; border-radius: 6px; border: 1px solid #334155; }
+.controls input { width: 64px; margin-left: 6px; }
+button { background: #3b82f6; color: #fff; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; }
+button:hover { background: #2563eb; }
+.hint { color: #94a3b8; margin-left: 8px; }
+main { padding: 12px 16px; }
+.grid { display: grid; gap: 2px; background: #0b1220; padding: 6px; border-radius: 8px; width: max-content; border: 1px solid #334155; }
+.cell { width: 24px; height: 24px; background: #111827; border: 1px solid #1f2937; border-radius: 4px; cursor: pointer; }
+.cell.wall { background: #334155; }
+.cell.start { background: #16a34a; }
+.cell.end { background: #ef4444; }
+.cell.visited { background: #0ea5e9; }
+.cell.path { background: #f59e0b; }
+.status { padding: 10px 16px; border-top: 1px solid #334155; color: #cbd5e1; }
